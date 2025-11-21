@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RECUP: PON TU NOMBRE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style_recup.css">
+</head>
+<body>
+    <div class="container">
+        <img src="assets/auriculares.jfif" alt="Auriculares Inalámbricos" class="product-image">
+        
+        <div class="product-header">
+            <h1 class="product-title">Auriculares Inalámbricos Premium XZ-1000</h1>
+            <div class="rating-summary">
+                <span class="rating-number" id="avgRating">4.5</span>
+                <span class="total-reviews" id="totalReviews">3 valoraciones</span>
+            </div>
+        </div>
+
+        <div class="write-review-section">
+            <h2>Escribe una opinión de persona cliente</h2>
+          
+            <form id="reviewForm">
+                <div class="form-group">
+                    <label>Valoración general</label>
+                    <div class="star-rating" id="starRating">
+                        <i class="fa-regular fa-star" data-value="1"></i>
+                        <i class="fa-regular fa-star" data-value="2"></i>
+                        <i class="fa-regular fa-star" data-value="3"></i>
+                        <i class="fa-regular fa-star" data-value="4"></i>
+                        <i class="fa-regular fa-star" data-value="5"></i>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="reviewTitle">Añada un titular</label>
+                    <input type="text" id="reviewTitle" placeholder="¿Qué es lo más importante que debes saber?">
+                </div>
+
+                <div class="form-group">
+                    <label for="reviewText">Añada una opinión escrita</label>
+                    <textarea id="reviewText" placeholder="¿Qué te gustó o qué no te gustó? ¿Para qué usaste este producto?"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="reviewerName">Tu nombre (opcional)</label>
+                    <input type="text" id="reviewerName" placeholder="Nombre">
+                </div>
+
+                <button type="submit" class="btn">Enviar</button>
+                <button type="button" class="btn btn-secondary" id="cancelBtn">Cancelar</button>
+            </form>
+        </div>
+
+        <div class="reviews-section">
+            <button class="btn toggle-reviews-btn" id="toggleReviewsBtn">Ver todas las opiniones</button>
+            <div id="reviewsList" class="hidden"></div>
+        </div>
+    </div>
+
+    <script>
+        // Usar Map para almacenar las reseñas
+        const reviewsMap = new Map();
+    
+        // Reseñas iniciales
+        reviewsMap.set(reviewIdCounter++, {
+            name: "Miren Arane",
+            rating: 5,
+            title: "Excelente calidad de sonido",
+            text: "Después de probar varios auriculares, estos son sin duda los mejores. La cancelación de ruido es impresionante y la batería dura todo el día.",
+            date: "15 de octubre de 2025"
+        });
+
+        reviewsMap.set(reviewIdCounter++, {
+            name: "Iker Aretxabala",
+            rating: 4,
+            title: "Muy buenos pero un poco caros",
+            text: "La calidad es indiscutible, aunque el precio es algo elevado. Los recomiendo si buscas lo mejor en auriculares inalámbricos.",
+            date: "8 de octubre de 2025"
+        });
+
+        reviewsMap.set(reviewIdCounter++, {
+            name: "Ane Beaskoa",
+            rating: 5,
+            title: "Perfectos para trabajar desde casa",
+            text: "Los uso todos los días para videollamadas y son fantásticos. El micrófono capta muy bien la voz y el sonido es cristalino.",
+            date: "2 de octubre de 2025"
+        });
+    </script>
+</body>
+</html>
